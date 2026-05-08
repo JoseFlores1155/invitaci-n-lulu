@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Invitación de Cumpleaños lulu 20 años!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #ff69b4; 
+            --primary-dark: #d41f7d;
+            --secondary: #fcd34d; 
+            --secondary-dark: #f59e0b;
+            --bg: #0b0f19;
+            --card: #161b22;
+            --text: #f0f6fc;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(255,105,180,0.2) 1%, transparent 1%),
+                radial-gradient(circle at 85% 85%, rgba(252,211,77,0.2) 1%, transparent 1%);
+            background-size: 80px 80px;
+            animation: moveBg 30s linear infinite;
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        @keyframes moveBg {
+            from { background-position: 0 0; }
+            to { background-position: 160px 160px; }
+        }
+
+        .card {
+            background-color: rgba(22, 27, 34, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 3rem 2rem;
+            border-radius: 40px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 105, 180, 0.15);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h1 { 
+            font-family: 'Dancing Script', cursive; 
+            font-size: 3.8rem; 
+            margin: 0;
+            background: linear-gradient(to right, var(--secondary), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(255,105,180,0.3));
+        }
+        
+        .cursive-msg { 
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin: 1.5rem 0 2.5rem;
+            line-height: 1.2;
+        }
+
+        .details {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 1.5rem;
+            border-radius: 25px;
+            margin-bottom: 2.5rem;
+            text-align: left;
+            border: 1px solid rgba(255, 105, 180, 0.2);
+        }
+
+        .details p { margin: 12px 0; font-size: 0.95rem; line-height: 1.4; }
+        strong { color: var(--secondary); font-weight: 700; }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 16px;
+            margin-bottom: 12px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            color: white;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(0,0,0,0.4); }
+
+        .btn-maps { background: linear-gradient(135deg, #6366f1, #4f46e5); }
+        .btn-drive { background: linear-gradient(135deg, #22c55e, #16a34a); }
+        .btn-rsvp { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); }
+
+        .footer-msg {
+            margin-top: 2rem;
+            padding: 15px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: var(--secondary);
+            border-top: 1px dashed rgba(252, 211, 77, 0.3);
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>¡Mi Cumple!</h1>
+        <p class="cursive-msg">¡Esperamos que todos puedan asistir a este día tan especial!</p>
+
+        <div class="details">
+            <p>📅 <strong>Fecha:</strong> 11 de Julio, 2026</p>
+            <p>⏰ <strong>Hora:</strong> 5:00 PM</p>
+            <p>📍 <strong>Lugar:</strong> Bagre 123, Valles de Pesquería, 66653 Pesquería, N.L.</p>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Bagre+123+Valles+de+Pesqueria+66653+Pesqueria+NL" target="_blank" class="btn btn-maps">
+            <span>📍</span> Ubicación en Maps
+        </a>
+
+        <a href="https://drive.google.com/drive/folders/1H_H_jk5shwHjQNJaasD1uvTD8umZJXWN" target="_blank" class="btn btn-drive">
+            <span>📸</span> Subir fotos al Drive
+        </a>
+
+        <a href="https://wa.me/528110360396?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20cumple" target="_blank" class="btn btn-rsvp">
+            <span>✅</span> Confirmar Asistencia
+        </a>
+
+        <span class="footer-msg">¡Te esperamos! ✨</span>
+    </div>
+
+</body>
+</html>
